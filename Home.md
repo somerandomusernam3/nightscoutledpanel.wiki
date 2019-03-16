@@ -14,4 +14,4 @@
 * Add your Nightscout's instance URL into run1.sh
 
 * Add the cron.sh file into your crontab (crontab -e)
-`* * * * * /home/pi/cron.sh >/dev/null 2>&1`
+* `* * * * * /home/pi/cron.sh >/dev/null 2>&1`
